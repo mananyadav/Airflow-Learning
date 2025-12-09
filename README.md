@@ -43,3 +43,59 @@ Contact
 =======
 
 The Astronomer CLI is maintained with love by the Astronomer team. To report a bug or suggest a change, reach out to our support.
+
+C:\PysparkProject\Git_Repositories\Airflow-Learning\dags\dataproc_dag.py
+gsutil cp dags/dataproc_dag.py gs://us-central1-composer-env-c764de25-bucket/dags
+
+ 
+
+gsutil cp dags/gcs_file_move_composer.py gs://us-central1-composer-env-c764de25-bucket/dags
+
+C:\PysparkProject\Git_Repositories\Airflow-Learning\dags\gcs_file_move_composer.py
+
+gsutil cp gs://file-move-26112025/landing/* gs://file-move-26112025/landing/workflow/Year=2025/MM=11/DD=26
+
+
+gsutil cp gs://file-move-26112025/landing/workflow/Year=2025/MM=11/DD=26 gs://file-move-26112025/landing/source=employee_data/Year=2025/MM=11/Day=28/Hour=18
+employee_data
+
+# Upload the DAG
+gsutil cp dags/gcs_file_move_csv_config.py gs://us-central1-composer-env-c764de25-bucket/dags/
+
+# Upload the CSV config file
+gsutil cp include/file_move_config.csv gs://us-central1-composer-env-c764de25-bucket/data/
+
+
+C:\PysparkProject\Git_Repositories\Airflow-Learning\dags\hourly_data_pipeline.py
+
+
+gsutil cp dags/hourly_data_pipeline.py gs://us-central1-composer-env-98473eb8-bucket/dags/
+
+
+C:\PysparkProject\Git_Repositories\Airflow-Learning\include\pipeline_config.json
+gsutil cp include/pipeline_config.json gs://us-central1-composer-env-98473eb8-bucket/data/
+
+
+
+
+file-move-26112025/landing/source=employee_data/Year=2025/MM=11/Day=28/Hour=18
+
+
+gsutil cp gs://file-move-26112025/landing/source=employee_data/Year=2025/MM=11/ gs://file-move-26112025/landing/source=employee_data/Year=2025/Month=11/
+
+
+# Upload Excel config to Composer
+gsutil cp include/pipeline_config.xlsx gs://us-central1-composer-env-98473eb8-bucket/data/
+
+# Upload updated DAG
+gsutil cp dags/hourly_data_pipeline.py gs://us-central1-composer-env-98473eb8-bucket/dags/
+
+
+C:\PysparkProject\Git_Repositories\Airflow-Learning\dags\template_basic_validation.py
+
+gsutil cp dags/template_basic_validation.py gs:// us-central1-composer-env-82a2d2b0-bucket/dags/
+
+
+"C:\PysparkProject\Git_Repositories\Airflow-Learning\include\pipeline_config_v2.xlsx"
+
+gsutil cp include/pipeline_config_v2.xlsx gs://us-central1-composer-env-82a2d2b0-bucket/data/

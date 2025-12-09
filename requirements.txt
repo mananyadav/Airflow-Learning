@@ -2,3 +2,6 @@
 apache-airflow
 pendulum
 requests
+apache-airflow-providers-google>=10.0.0
+google-cloud-storage
+openpyxl

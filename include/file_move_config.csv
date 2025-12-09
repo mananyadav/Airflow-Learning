@@ -1,0 +1,4 @@
+source_bucket,source_prefix,destination_bucket,destination_prefix,description
+file-move-26112025,landing/workflow/Year=2025/MM=11/DD=26/,file-move-26112025,processed/workflow/Year=2025/MM=11/DD=26/,Move processed files
+file-move-26112025,landing/workflow/Year=2025/MM=11/DD=27/,file-move-26112025,processed/workflow/Year=2025/MM=11/DD=27/,Move next day files
+file-move-26112025,raw/data/,file-move-26112025,archive/data/,Archive raw data

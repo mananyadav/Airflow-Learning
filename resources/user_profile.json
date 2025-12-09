@@ -1,0 +1,11 @@
+{
+  "user_id": 101,
+  "name": "Aarav Sharma",
+  "email": "aarav.sharma@example.com",
+  "age": 29,
+  "is_active": true,
+  "preferences": {
+    "language": "en",
+    "timezone": "Asia/Kolkata"
+  }
+}

@@ -10,5 +10,7 @@ webserver_config.py
 airflow.cfg
 airflow.db
 .idea/
+.credentials/
+include/*.json
 
 
